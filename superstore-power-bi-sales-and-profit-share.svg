@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="276" viewBox="0 0 800 276" role="img" aria-labelledby="name details">
+<title id="name">Superstore sales and profit by category | Arjun Gupta</title>
+<desc id="details">In the Power BI sample, Technology contributed 30.1% of sales and 51.6% of profit. Office Supplies accounted for 41.1% of sales and 42.7% of profit. Furniture contributed 28.8% of sales and 5.7% of profit.</desc>
+<rect width="800" height="276" rx="19" fill="#101811"/>
+<g font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="20">
+<text x="32" y="42" fill="#f4f5ed" font-size="25" font-weight="700">Superstore  ·  Sales and profit mix</text>
+<text x="766" y="41" text-anchor="end" fill="#c5ff78" font-size="16" font-weight="600" letter-spacing="2">POWER BI</text>
+<g fill="#f4f5ed" font-size="18">
+<circle cx="40" cy="82" r="7" fill="#c5ff78"/><text x="57" y="88">Technology</text>
+<circle cx="229" cy="82" r="7" fill="#8ddad7"/><text x="246" y="88">Office Supplies</text>
+<circle cx="454" cy="82" r="7" fill="#d5d7ec"/><text x="471" y="88">Furniture</text>
+</g>
+<text x="32" y="148" fill="#f6f7ed" font-weight="600">Sales</text>
+<rect x="154.00" y="119" width="183.93" height="44" fill="#c5ff78"/><text x="245.97" y="148" text-anchor="middle" font-size="19" font-weight="700" fill="#101811">30.1%</text>
+<rect x="337.93" y="119" width="251.60" height="44" fill="#8ddad7"/><text x="463.73" y="148" text-anchor="middle" font-size="19" font-weight="700" fill="#101811">41.1%</text>
+<rect x="589.53" y="119" width="176.47" height="44" fill="#d5d7ec"/><text x="677.76" y="148" text-anchor="middle" font-size="19" font-weight="700" fill="#101811">28.8%</text>
+<text x="32" y="210" fill="#f6f7ed" font-weight="600">Profit</text>
+<rect x="154.00" y="181" width="315.87" height="44" fill="#c5ff78"/><text x="311.94" y="210" text-anchor="middle" font-size="19" font-weight="700" fill="#101811">51.6%</text>
+<rect x="469.87" y="181" width="261.19" height="44" fill="#8ddad7"/><text x="600.47" y="210" text-anchor="middle" font-size="19" font-weight="700" fill="#101811">42.7%</text>
+<rect x="731.06" y="181" width="34.94" height="44" fill="#d5d7ec"/><text x="748.53" y="210" text-anchor="middle" font-size="14" font-weight="700" fill="#101811">5.7%</text>
+<text x="32" y="254" font-size="15" fill="#bcc9bc">Share of total  ·  5,901 order lines</text>
+<text x="766" y="254" text-anchor="end" font-size="15" fill="#bcc9bc">Arjun Gupta</text>
+</g>
+</svg>
