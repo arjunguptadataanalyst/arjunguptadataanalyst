@@ -1,6 +1,6 @@
-# Arjun Gupta · Data Analyst
+# Arjun Gupta (Arjun Analyst) · Data Analyst in New Delhi
 
-[Portfolio](https://arjunguptadataanalyst.github.io/) · [Résumé](https://arjunguptadataanalyst.github.io/resume.html) · [LinkedIn](https://www.linkedin.com/in/arjunguptadataanalyst/) · [Kaggle datasets](https://www.kaggle.com/arjunguptadatanalyst)
+[Portfolio](https://arjunguptadataanalyst.github.io/) · [Résumé](https://arjunguptadataanalyst.github.io/resume.html) · [LinkedIn](https://www.linkedin.com/in/arjunguptadataanalyst/) · [Kaggle datasets](https://www.kaggle.com/arjunguptadatanalyst) · [YouTube](https://www.youtube.com/@arjun.analyst)
 
 I’m the **Lead Data Analyst at Delhi School of Skill Development** in New Delhi. I write SQL queries, check reports against source records and define performance measures in Power BI. I also teach analytics through DSSD and FSD Foundation.
 
@@ -25,7 +25,7 @@ The project names open my repositories. The case studies explain the checks, fin
 
 I’ve trained **1,560+ learners** and delivered **25+ guest faculty sessions**. In class, I ask students to explain which decision their report supports, then trace that recommendation back to the data.
 
-[Student dashboards](https://arjunguptadataanalyst.github.io/#student-projects) · [Guest lectures](https://arjunguptadataanalyst.github.io/#guest-lectures) · [PHDCCI roundtable](https://arjunguptadataanalyst.github.io/#national-skill-summit)
+[Teaching & talks](https://arjunguptadataanalyst.github.io/teaching.html) · [Student dashboards](https://arjunguptadataanalyst.github.io/teaching.html#student-projects) · [Guest lectures](https://arjunguptadataanalyst.github.io/teaching.html#guest-lectures) · [PHDCCI roundtable](https://arjunguptadataanalyst.github.io/teaching.html#national-skill-summit)
 
 For analytics roles, workshops or guest lectures, [get in touch](https://arjunguptadataanalyst.github.io/#contact).
 
