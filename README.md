@@ -1,6 +1,8 @@
 # Arjun Gupta (Arjun Analyst) · Data Analyst in New Delhi
 
-[Portfolio](https://arjunguptadataanalyst.github.io/) · [Résumé](https://arjunguptadataanalyst.github.io/resume.html) · [LinkedIn](https://www.linkedin.com/in/arjunguptadataanalyst/) · [Kaggle datasets](https://www.kaggle.com/arjunguptadatanalyst) · [YouTube](https://www.youtube.com/@arjun.analyst)
+<a href="https://www.linkedin.com/in/arjunguptadataanalyst/"><img src="https://arjunguptadataanalyst.github.io/arjun-gupta-arjun-analyst-data-analyst-new-delhi.jpg" alt="Arjun Gupta, Data Analyst in New Delhi, smiling in a light blue shirt and black glasses against a light background" width="160" align="right"></a>
+
+[Portfolio](https://arjunguptadataanalyst.github.io/) · [Résumé](https://arjunguptadataanalyst.github.io/resume.html) · [LinkedIn](https://www.linkedin.com/in/arjunguptadataanalyst/) · [Kaggle datasets](https://www.kaggle.com/arjunguptadatanalyst) · [About.me](https://about.me/arjunguptadataanalyst) · [YouTube](https://www.youtube.com/@arjun.analyst)
 
 I’m the **Lead Data Analyst at Delhi School of Skill Development** in New Delhi. I write SQL queries, check reports against source records and define performance measures in Power BI. I also teach analytics through DSSD and FSD Foundation.
 
