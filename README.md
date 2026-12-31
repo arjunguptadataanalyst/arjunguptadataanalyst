@@ -21,6 +21,19 @@ The project names open my repositories. The case studies explain the checks, fin
 | [Online Bookstore](https://github.com/arjunguptadataanalyst/online-bookstore-sql) | SQL Server | [Which books had more copies ordered than the listed stock?](https://arjunguptadataanalyst.github.io/online-bookstore-sql.html) |
 | [Walmart](https://github.com/arjunguptadataanalyst/walmart-sales-sql) | SQL Server | [Which product lines led by units sold and by revenue?](https://arjunguptadataanalyst.github.io/walmart-sql.html) |
 
+## Free practice datasets
+
+I publish datasets on Kaggle for SQL, Power BI and Excel practice. [Choose one by skill](https://arjunguptadataanalyst.github.io/datasets.html).
+
+| Dataset | Size | Good for |
+| --- | --- | --- |
+| [Paytm UPI transactions](https://www.kaggle.com/datasets/arjunguptadatanalyst/paytm-upi-transactions-dataset) | 800,000 synthetic payments, 7 files | Cleaning data and fixing broken joins |
+| [Zepto quick commerce](https://www.kaggle.com/datasets/arjunguptadatanalyst/zepto-sales-dataset) | 650,000 synthetic orders, 6 files | Star schemas and Power BI models |
+| [Bonkers Corner sales](https://www.kaggle.com/datasets/arjunguptadatanalyst/bonkers-corner-sales-dataset-excel-dashboard) | 75,000 simulated rows and the finished workbook | Data cleaning in Excel |
+| [Walmart sales](https://www.kaggle.com/datasets/arjunguptadatanalyst/walmart-sales-dataset-sql) | 2,000 invoices, half adapted from a public sample | First SQL queries |
+
+The company names describe the scenario. None of this is real company data.
+
 ## Teaching and industry
 
 I’ve trained **1,560+ learners** and delivered **25+ guest faculty sessions**. In class, I ask students to explain which decision their report supports, then trace that recommendation back to the data.
