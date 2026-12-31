@@ -21,16 +21,22 @@ The project names open my repositories. The case studies explain the checks, fin
 | [Online Bookstore](https://github.com/arjunguptadataanalyst/online-bookstore-sql) | SQL Server | [Which books had more copies ordered than the listed stock?](https://arjunguptadataanalyst.github.io/online-bookstore-sql.html) |
 | [Walmart](https://github.com/arjunguptadataanalyst/walmart-sales-sql) | SQL Server | [Which product lines led by units sold and by revenue?](https://arjunguptadataanalyst.github.io/walmart-sql.html) |
 
-## Free practice datasets
+## Free datasets for data analytics practice
 
-I publish datasets on Kaggle for SQL, Power BI and Excel practice. [Choose one by skill](https://arjunguptadataanalyst.github.io/datasets.html).
+These ten datasets are free to download on Kaggle. Each page explains the columns and works through one question. [Compare all ten](https://arjunguptadataanalyst.github.io/datasets.html).
 
 | Dataset | Size | Good for |
 | --- | --- | --- |
-| [Paytm UPI transactions](https://www.kaggle.com/datasets/arjunguptadatanalyst/paytm-upi-transactions-dataset) | 800,000 synthetic payments, 7 files | Cleaning data and fixing broken joins |
-| [Zepto quick commerce](https://www.kaggle.com/datasets/arjunguptadatanalyst/zepto-sales-dataset) | 650,000 synthetic orders, 6 files | Star schemas and Power BI models |
-| [Bonkers Corner sales](https://www.kaggle.com/datasets/arjunguptadatanalyst/bonkers-corner-sales-dataset-excel-dashboard) | 75,000 simulated rows and the finished workbook | Data cleaning in Excel |
-| [Walmart sales](https://www.kaggle.com/datasets/arjunguptadatanalyst/walmart-sales-dataset-sql) | 2,000 invoices, half adapted from a public sample | First SQL queries |
+| [Walmart supermarket sales](https://arjunguptadataanalyst.github.io/walmart-sales-dataset.html) | 2,000 invoices, half adapted from a public sample | First SQL queries |
+| [Superstore sales](https://arjunguptadataanalyst.github.io/superstore-sales-dataset.html) | 5,901 order lines from a public sample | Power BI dashboards |
+| [Fast food sales](https://arjunguptadataanalyst.github.io/fast-food-sales-dataset.html) | 20,000 simulated order lines, 6 tables | A first data model |
+| [Bonkers Corner fashion sales](https://arjunguptadataanalyst.github.io/bonkers-corner-sales-dataset.html) | 75,000 simulated rows and the finished workbook | Data cleaning in Excel |
+| [Hotel bookings, India](https://arjunguptadataanalyst.github.io/hotel-booking-dataset.html) | 300,000 synthetic bookings | Python and dates |
+| [Apple India sales](https://arjunguptadataanalyst.github.io/apple-india-sales-dataset.html) | 300,000 synthetic store sales | Pivot tables and trends |
+| [Zepto quick commerce](https://arjunguptadataanalyst.github.io/zepto-sales-dataset.html) | 650,000 synthetic orders, 6 tables | Star schemas and Power BI models |
+| [boAt audio sales](https://arjunguptadataanalyst.github.io/boat-sales-dataset.html) | 975,000 synthetic orders, 5 tables | Profit and returns |
+| [Car sales, India](https://arjunguptadataanalyst.github.io/car-sales-dataset.html) | 800,000 synthetic invoices, 3 tables | Fixing dates and prices |
+| [Paytm UPI transactions](https://arjunguptadataanalyst.github.io/paytm-upi-transactions-dataset.html) | 800,000 synthetic payments, 7 tables | Cleaning data and fixing broken joins |
 
 The company names describe the scenario. None of this is real company data.
 
